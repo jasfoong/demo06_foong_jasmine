@@ -1,1 +1,78 @@
+/*
+* --------------------------------------------
+* Custom styles to override the default Bootstrap ones
+* --------------------------------------------
+*/
 
+/* New Color Palette:
+* Dark green (Text): 002400
+* Lavender (Primary): DBD2E0
+* Pakistan green (Secondary): 273B09
+* Dark moss green  (Accents): 58641D
+* Moss green (Accents): 7B904B
+*/
+
+* {
+    font-family: Roboto
+}
+
+.bg-info {
+    background-color: #7B904B !important;
+    /* Light green for secondary backgrounds */
+}
+
+.navbar-light .navbar-brand,
+.navbar-light .navbar-nav .nav-link {
+    color: #273B09;
+    /* Dark green for brand name & nav links for visibility */
+}
+
+.navbar-brand {
+    font-family: "BBH Sans Bartle"
+}
+
+.btn-info {
+    color: #58641D;
+    /* Lightest shade for text on info button for contrast */
+    background-color: #DBD2E0;
+    /* Light green for button background */
+    border-color: #58641D;
+    /* Dark green for button border */
+}
+
+.btn-primary {
+    color: #273B09;
+    /* Lightest shade for text */
+    font-size: 150%;
+    background-color: #7B904B;
+    /* Dark green for 58641D button background */
+    border-color: #7B904B;
+    /* Reddish-brown for border to use as accent */
+    border-width: thick;
+}
+
+.card-body {
+    padding: 10px 0px;
+}
+
+body {
+    background-color: #DBD2E0;
+    /* Lightest shade for body background to follow the 60% rule */
+}
+
+.btn-check,
+.btn-outline-primary {
+    background-color: #7B904B;
+    color:#273B09;
+    border-color: #273B09;
+}
+
+.dropdown-toggle {
+    background-color: #7B904B;
+    color: #273B09;
+    border-color: #273B09;
+}
+
+.copyright {
+    text-align: center;
+}
